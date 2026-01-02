@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* bg-gradient-to-b from-sky-400 to-sky-200 */
+@layer base {
+  body {
+    @apply mt-1 p-8 ;
+  }
+  h1 {
+    @apply font-bold font-serif text-3xl text-white ;
+  }
+  p{
+    @apply font-bold font-serif text-xl text-white ;
+  }
+}
+
