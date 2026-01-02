@@ -14,20 +14,26 @@ const Home = () => {
   return (
     <>
       <Header />
-      <div className="flex flex-row flex-wrap gap-3">
+      <div className="flex flex-row flex-wrap gap-5">
         {products.map((product) => {
           return (
             <div
               key={product.id}
-              className=" flex items-center gap-3 w-64 mt-3 border  "
+              className=" flex items-center rounded justify-center gap-3 w-64 mt-3 border  "
             >
               <div>
                 <img
                   src={product.images[0]}
                   alt="phtoto"
-                  className="w-40 h-50 object-cover rounded"
+                  className="w-64 h-70 object-cover rounded"
                 />
                 <h2>{product.title}</h2>
+                <h2>${product.price}</h2>
+                <div className="flex items-center">
+                  <button className="bg-blue-500 px-5 py-3 w-full mx-5 rounded-2xl my-2 text-white">
+                    Buy
+                  </button>
+                </div>
               </div>
             </div>
           );
