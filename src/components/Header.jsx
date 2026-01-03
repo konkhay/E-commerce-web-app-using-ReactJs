@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
-const Header = () => {
+const Header = ({addCart}) => {
   return (
     <div className="flex bg-blue-500 rounded-2xl p-2 items-center gap-3">
       {/* <Link to="/"> */}
@@ -45,7 +45,7 @@ const Header = () => {
           />
         </svg>
       </div>
-      <p>5</p>
+      <p>{addCart}</p>
     </div>
   );
 };
