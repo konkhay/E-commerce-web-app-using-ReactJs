@@ -1,20 +1,13 @@
-import React, { useEffect, useState } from "react";
-import Header from "../components/Header";
-import axios from "axios";
+import React from "react";
 
-const Home = ({AddCart, addCart}) => {
-  const [products, setProducts] = useState([]);
+
+
+const Home = ({addItemToCart,products}) => {
+   
   
-  useEffect(() => {
-    axios.get("https://api.escuelajs.co/api/v1/products").then((response) => {
-      setProducts(response.data);
-      console.log(response.data);
-    });
-  }, []);
-    
   return (
     <>
-      <Header addCart={addCart} />
+   
       <div className="flex flex-row flex-wrap gap-5 justify-center items-center">
         {products.map((product) => {
           return (
@@ -32,7 +25,7 @@ const Home = ({AddCart, addCart}) => {
                 {/* <h2>{product.description}</h2> */}
                 <h2>${product.price}</h2>
                 <div className="flex items-center">
-                  <button onClick={AddCart} className="bg-blue-500 px-5 py-3 w-full mx-5 rounded-2xl my-2 text-white">
+                  <button onClick={()=>(addItemToCart(product))} className="bg-blue-500 px-5 py-3 w-full mx-5 rounded-2xl my-2 text-white">
                     Buy
                   </button>
                 </div>
