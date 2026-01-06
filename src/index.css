@@ -17,7 +17,7 @@
  
 }
  .title-text{
-    @apply text-xl font-medium text-blue-400; 
+    @apply text-xl font-medium text-blue-400 w-3/4; 
   }
 
 

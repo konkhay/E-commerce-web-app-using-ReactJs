@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 const Header = ({addCart}) => {
   return (
-    <div className="flex bg-blue-500 rounded-2xl p-2 items-center gap-3">
+    <div className="flex bg-blue-500 rounded-2xl p-2 items-center justify-between gap-3">
       {/* <Link to="/"> */}
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -24,11 +24,11 @@ const Header = ({addCart}) => {
          </Link>
         
       {/* </Link> */}
-      <div className="border m-auto py-3 px-8">
+      <div className="border m-auto py-3 px-8 hidden md:block">
         <input type="text" placeholder="search " className="text-center" />
       </div>
-      <Link to="/tricking">Tricking</Link>
-      <Link to="/orders">my orders</Link>
+      <Link className="hidden md:block" to="/tricking">Tricking</Link>
+      <Link className="hidden md:block" to="/orders">my orders</Link>
       <div>
       <Link to='cartpages'>
           <svg
