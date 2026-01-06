@@ -17,8 +17,8 @@ const App = () => {
     let addItemToCart = (product)=>{
         let item = {
             id: product.id,
-            name: product.title,
-            image: product.images[0],
+            title: product.title,
+            images: product.images[0],
             price: product.price,
             quantity: 1,
             order: false,
