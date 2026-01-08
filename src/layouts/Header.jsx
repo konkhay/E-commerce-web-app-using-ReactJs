@@ -53,6 +53,7 @@ const Header = ({ addCart }) => {
         </Link>
         {addCart > 0 && <p className="absolute top-14 right-10">{addCart}</p>}
       </div>
+      
     </div>
   );
 };
