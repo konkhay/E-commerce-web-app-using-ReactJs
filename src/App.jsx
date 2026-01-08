@@ -3,7 +3,7 @@ import React, { useState, useEffect } from "react";
 import { Routes, Route } from "react-router-dom";
 import Header from "./layouts/Header";
 import Login from "./pages/Login";
-import Orders from "./pages/Orders";
+
 import Cart from "./pages/Cart";
 import Home from "./pages/Home";
 import axios from "axios";
@@ -72,7 +72,7 @@ const App = () => {
           }
         />
         <Route path="Login" element={<Login />} />
-        <Route path="orders" element={<Orders />} />
+      
         <Route
           path="cartpages"
           element={<Cart cartItems={cartItems} totalPrice={totalPrice} />}
