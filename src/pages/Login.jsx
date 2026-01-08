@@ -23,22 +23,15 @@ const Login = () => {
         />
 
         <div className="w-24 h-5 mb-5">
-          <button className=" bg-blue-500 text-white rounded-lg">
-            Login
-          </button>
+          <button className=" bg-blue-500 text-white rounded-lg">Login</button>
         </div>
       </form>
-    <div className="flex justify-center items-center gap-3">
-      don't have account?
-        <Link
-        className="text-blue-400 "
-        to="/signup"
-      >
-         Sign Up 
-      </Link>
-    </div>
-    
-    
+      <div className="flex justify-center items-center gap-3">
+        don't have account?
+        <Link className="text-blue-400 " to="/signup">
+          Sign Up
+        </Link>
+      </div>
     </>
   );
 };

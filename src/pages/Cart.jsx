@@ -10,7 +10,7 @@ const Cart = ({ cartItems, totalPrice }) => {
   // };
   return (
     <>
-      <div className="mt-5 flex flex-row flex-wrap gap-5 justify-center items-center">
+      <div className="mt-10 grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
         {cartItems.length > 0 &&
           cartItems.map((product) => {
             return (
