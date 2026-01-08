@@ -24,10 +24,10 @@ const Header = ({addCart}) => {
          </Link>
         
       {/* </Link> */}
-      <div className="border m-auto py-3 px-8 hidden md:block">
-        <input type="text" placeholder="search " className="text-center" />
+      <div className="border m-auto  hidden md:block">
+        <input type="text" placeholder="search " className="text-center px-5 py-3" />
       </div>
-      <Link className="hidden md:block" to="/tricking">Tricking</Link>
+      <Link className="hidden md:block" to="/Login">Login</Link>
       <Link className="hidden md:block" to="/orders">my orders</Link>
       <div>
       <Link to='cartpages'>
@@ -37,7 +37,7 @@ const Header = ({addCart}) => {
           viewBox="0 0 24 24"
           strokeWidth={1.5}
           stroke="currentColor"
-          className="size-6"
+          className="size-6 relative "
         >
           <path
             strokeLinecap="round"
@@ -46,9 +46,9 @@ const Header = ({addCart}) => {
           />
         </svg>
       </Link>
-      
+       {addCart >0  && <p className="absolute top-14 right-10">{addCart}</p>}
       </div>
-      <p>{addCart}</p>
+    
     </div>
   );
 };

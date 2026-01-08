@@ -3,18 +3,18 @@ import React from "react";
 const Home = ({ addItemToCart, products }) => {
   return (
     <>
-      <div className="flex flex-row flex-wrap gap-5 justify-center items-center">
-        {products.map((product) => {
+      <div className="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 mt-10">
+        {products.length>0 && products.map((product) => {
           return (
             <div
               key={product.id}
-              className=" flex items-center rounded justify-center gap-3 w-64 mt-3 border    "
+              className=" w-64 h-110 border rounded-xl flex flex-col  "
             >
               <div>
                 <img
                   src={product.images[0]}
                   alt="phtoto"
-                  className="w-64 h-70 object-cover rounded "
+                  className="h-64 w-full object-cover rounded-t-xl "
                 />
                 <h2 className="title-text ">{product.title}</h2>
                 {/* <h2>{product.description}</h2> */}

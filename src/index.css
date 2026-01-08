@@ -12,12 +12,12 @@
     @apply font-bold font-serif text-xl text-white ;
   }
   button{
-    @apply bg-blue-500 px-5 py-3 w-full mx-5 rounded-2xl my-2 text-white
+    @apply bg-blue-500 px-5 py-3 w-full mx-5 rounded-2xl my-2 text-white hover:shadow-2xl hover:bg-blue-700 transition-shadow 
   }
  
 }
  .title-text{
-    @apply text-xl font-medium text-blue-400 w-3/4; 
+    @apply text-xl font-medium text-blue-400 w-[80%]; 
   }
 
 
